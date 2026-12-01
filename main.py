@@ -7,11 +7,13 @@ Writes a one-line high-protein donut recipe (1 kg batch) to
 
 import os
 
-LINE = ("High-protein donuts, 1 kg batch: 400 g Greek yogurt, 300 g "
-        "oat flour, 4 scoops whey, 3 eggs, 2 tsp baking powder, 1 "
-        "tsp vanilla, 60 g honey; mix, pipe into molds, bake 18 min "
-        "at 180 C; glaze with 100 g dark chocolate and crushed "
-        "peanuts. About 95 g protein per kg, 8 donuts.")
+LINE = ("1 kg high-protein donuts: mix 300 g flour, 200 g whey, 10 g "
+        "yeast, 40 g sugar, 2 eggs, 150 ml warm milk, 40 g butter, 5 g "
+        "salt; knead 8 min, proof 1 h, roll and cut, proof 30 min, fry "
+        "2 min a side at 175 C. Glaze 1: 100 g dark chocolate + 20 g "
+        "butter, melted. Glaze 2: 80 g Greek yogurt + 30 g honey + "
+        "lemon zest. Anti-grease tips: keep oil at 175 C, drain on a "
+        "rack not paper, fry small batches so the oil stays hot.")
 
 
 def main():
